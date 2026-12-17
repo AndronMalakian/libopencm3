@@ -68,7 +68,7 @@ libstm32h7 = static_library(
 		libstm32_qspi_v1_sources,
 		libstm32_rcc_sources,
 		libstm32_rng_v1_sources,
-		libstm32_spi_v2_sources,
+		libstm32_spi_v3_sources,
 		libstm32_timer_sources,
 		libstm32_usart_v2_sources,
 		libstm32_usart_fifos_sources,
